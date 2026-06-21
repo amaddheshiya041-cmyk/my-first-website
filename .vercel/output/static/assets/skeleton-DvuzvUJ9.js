@@ -1,0 +1,1 @@
+import{e as s,j as n,p as o}from"./index-CPh07M1z.js";const t=[["path",{d:"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z",key:"10ikf1"}]],c=s("play",t);function i({className:a,...e}){return n.jsx("div",{className:o("animate-pulse rounded-md bg-primary/10",a),...e})}export{c as P,i as S};

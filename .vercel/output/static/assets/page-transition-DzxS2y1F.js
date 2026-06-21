@@ -1,0 +1,1 @@
+import{j as a,m as t}from"./index-CPh07M1z.js";const n={initial:{opacity:0,y:12},animate:{opacity:1,y:0}};function s({children:i}){return a.jsx(t.div,{variants:n,initial:"initial",animate:"animate",transition:{duration:.3,ease:[.22,1,.36,1]},children:i})}export{s as P};
